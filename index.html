@@ -1,57 +1,91 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Veresiye Defteri - Gizlilik Politikası ve Kullanım Koşulları</title>
-<meta name="description" content="Veresiye Defteri uygulamasının gizlilik politikası ve kullanım koşulları.">
-<style>
-:root{--bg:#f7f5ef;--fg:#1b2420;--muted:#55645d;--card:#ffffff;--line:#d9ded8;--accent:#10503f}
-@media (prefers-color-scheme:dark){:root{--bg:#101612;--fg:#e8efe9;--muted:#9fb0a6;--card:#18211c;--line:#2a3830;--accent:#7ddbb8}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:720px;margin:0 auto;padding:24px 16px 56px}
-h1{font-size:1.6rem;margin:.2em 0 .1em}
-h2{font-size:1.3rem;margin:0 0 .6em;color:var(--accent)}
-.meta{color:var(--muted);font-size:.92rem;margin-bottom:1.2em}
-section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 8px;margin:18px 0}
-ol{padding-left:1.2em;margin:0 0 10px}
-li{margin:0 0 .8em}
-nav a{color:var(--accent);margin-right:14px}
-a{color:var(--accent)}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veresiye Defteri — Gizlilik Politikası</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #1b2430;
+      --muted: #526071;
+      --border: #dfe5ec;
+      --accent: #0f6e5c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #11161c;
+        --card: #182028;
+        --text: #eef2f6;
+        --muted: #a6b4c4;
+        --border: #283442;
+        --accent: #4ecbb1;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.6rem;
+      color: var(--accent);
+    }
+    .meta {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    ol {
+      padding-left: 20px;
+      margin: 0;
+    }
+    li {
+      margin-bottom: 12px;
+    }
+    footer {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body>
-<main>
-<h1>Veresiye Defteri</h1>
-<p class="meta">Geliştirici: denaver0666 · İletişim: <a href="mailto:yunusemredogan494@gmail.com">yunusemredogan494@gmail.com</a><br>Son güncelleme: 14 Aralık 2026 · Uygulama sürümü 1.1.0</p>
-<nav><a href="#gizlilik">Gizlilik Politikası</a><a href="#kosullar">Kullanım Koşulları</a></nav>
+  <main>
+    <h1>Veresiye Defteri — Gizlilik Politikası</h1>
+    <p class="meta">Geliştirici: denaver0666 • İletişim: yunusemredogan494@gmail.com</p>
 
-<section id="gizlilik">
-<h2>Gizlilik Politikası</h2>
-<ol>
-<li><strong>Veri toplamıyoruz.</strong> Uygulamaya girdiğiniz müşteri adı, telefon, hesap türü, isteğe bağlı firma unvanı, vergi dairesi, vergi no / TC kimlik no, borç, tahsilat ve ödeme türü kayıtları yalnızca sizin telefonunuzda şifreli yerel veritabanında durur; isteğe bağlı işletme adı da yalnızca cihazınızdaki yerel ayarlarda saklanır. Bu veriler bize veya üçüncü kişilere gönderilmez.</li>
-<li><strong>İnternet kullanmıyoruz.</strong> Uygulamada internet izni, reklam, analiz aracı, hesap açma ve bulut yedekleme yoktur. Çerez kullanılmaz.</li>
-<li><strong>PDF ekstreler ve paylaşma.</strong> Müşteri ekstresi yalnızca siz istediğinizde cihazınızda oluşturulur, geçici olarak uygulama önbelleğinde tutulur ve siz paylaşmayı veya yazdırmayı seçmedikçe cihazdan çıkmaz. Paylaşma yalnızca Android paylaşım menüsü üzerinden sizin seçtiğiniz uygulamayla gerçekleşir.</li>
-<li><strong>İzinler.</strong> Yalnızca isterseniz vade hatırlatma bildirimi için bildirim izni istenir. Bildirimde müşteri adı, firma bilgisi veya tutar yazmaz.</li>
-<li><strong>Yedekler ve dışa aktarma sizindir.</strong> Şifreli yedek ve CSV dosyalarını siz oluşturur, siz saklarsınız. Yedek şifresi uygulamada tutulmaz; unutulursa biz de açamayız. CSV dosyaları (vergi no ve firma bilgileri dahil) şifresizdir, dikkatli saklayın.</li>
-<li><strong>Müşterilerinizin verisi.</strong> Defterinize girdiğiniz kişilerin ve firmaların bilgilerinden, 6698 sayılı KVKK kapsamında siz sorumlusunuz. Bu verileri yalnızca gerektiği kadar tutmanızı öneririz.</li>
-<li><strong>Silme.</strong> Uygulamayı kaldırırsanız telefondaki kayıtlar silinir. Yedeğiniz yoksa geri getirilemez.</li>
-<li><strong>Değişiklik.</strong> Politika değişirse uygulama güncellemesinde duyurulur.</li>
-</ol>
-</section>
+    <ol>
+      <li><strong>Veri toplamıyoruz.</strong> Uygulamaya girdiğiniz müşteri adı, telefon, müşteri grubu, hesap türü, isteğe bağlı firma unvanı, vergi dairesi, vergi no / TC kimlik no, borç, tahsilat ve ödeme türü kayıtları yalnızca sizin telefonunuzda şifreli yerel veritabanında durur; özet ve vadesi geçmiş hesaplamalar cihaz içinde yapılır ve isteğe bağlı işletme adı da yalnızca cihazınızdaki yerel ayarlarda saklanır. Bu veriler bize veya üçüncü kişilere gönderilmez.</li>
+      <li><strong>İnternet kullanmıyoruz.</strong> Uygulamada internet izni, reklam, analiz aracı, hesap açma ve bulut yedekleme yoktur. Çerez kullanılmaz.</li>
+      <li><strong>PDF ekstreler ve paylaşma.</strong> Müşteri ekstresi yalnızca siz istediğinizde cihazınızda oluşturulur, geçici olarak uygulama önbelleğinde tutulur ve siz paylaşmayı veya yazdırmayı seçmedikçe cihazdan çıkmaz. Paylaşma yalnızca Android paylaşım menüsü üzerinden sizin seçtiğiniz uygulamayla gerçekleşir.</li>
+      <li><strong>İzinler.</strong> Yalnızca isterseniz vade hatırlatma bildirimi için bildirim izni istenir. Bildirimde müşteri adı, firma bilgisi, özet tutarları veya bakiye yazmaz.</li>
+      <li><strong>Yedekler ve dışa aktarma sizindir.</strong> Şifreli yedek ve CSV dosyalarını siz oluşturur, siz saklarsınız. Yedek şifresi uygulamada tutulmaz; unutulursa biz de açamayız. CSV dosyaları (vergi no, firma ve müşteri grubu bilgileri dahil) şifresizdir, dikkatli saklayın.</li>
+      <li><strong>Müşterilerinizin verisi.</strong> Defterinize girdiğiniz kişilerin ve firmaların bilgilerinden, 6698 sayılı KVKK kapsamında siz sorumlusunuz. Bu verileri yalnızca gerektiği kadar tutmanızı öneririz.</li>
+      <li><strong>Silme.</strong> Uygulamayı kaldırırsanız telefondaki kayıtlar silinir. Yedeğiniz yoksa geri getirilemez.</li>
+      <li><strong>Değişiklik.</strong> Politika değişirse uygulama güncellemesinde duyurulur.</li>
+    </ol>
 
-<section id="kosullar">
-<h2>Kullanım Koşulları</h2>
-<ol>
-<li>Uygulama, kayıtlarınızı tutmanıza yardımcı bir defterdir; resmî muhasebe, fatura veya vergi belgesi yerine geçmez.</li>
-<li>Yedek almak sizin sorumluluğunuzdadır. Telefon kaybolması, bozulması, unutulan yedek şifresi veya yanlış geri yükleme nedeniyle oluşan veri kaybından geliştirici sorumlu tutulamaz.</li>
-<li>Hesaplamalar girdiğiniz verilere dayanır. Girdiğiniz bilgilerin doğruluğundan siz sorumlusunuz.</li>
-<li>Uygulama olduğu gibi sunulur. Yasaların izin verdiği ölçüde, kesintisiz ve hatasız çalışacağı garanti edilmez.</li>
-<li>Uygulamayı yalnızca kendi verileriniz veya aktarma yetkiniz olan veriler için kullanın.</li>
-<li>Sorular için: <a href="mailto:yunusemredogan494@gmail.com">yunusemredogan494@gmail.com</a></li>
-</ol>
-</section>
-</main>
+    <footer>
+      Son güncelleme: 1 Ocak 2027 • Sürüm 1.2.2
+    </footer>
+  </main>
 </body>
 </html>
